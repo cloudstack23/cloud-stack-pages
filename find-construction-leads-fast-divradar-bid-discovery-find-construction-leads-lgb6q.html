@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Construction Leads Fast | DivRadar Bid Discovery</title>
+    <meta name="description" content="Looking to find construction leads before your competitors? DivRadar scans US & Canada sources to help you discover bids, review plans, and win more projects.">
+    <meta name="keywords" content="find construction leads, construction bids, construction projects, bid discovery platform">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Find Construction Leads Fast | DivRadar">
+    <meta property="og:description" content="Discover upcoming construction projects before your competitors do with DivRadar. The premier online construction bid discovery platform.">
+    <meta property="og:url" content="https://divradar.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="DivRadar">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Find Construction Leads Fast | DivRadar">
+    <meta name="twitter:description" content="Discover upcoming construction projects before your competitors do with DivRadar.">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "DivRadar",
+      "url": "https://divradar.com/",
+      "description": "Discover upcoming construction projects before your competitors do with DivRadar. We help construction businesses spend less time searching for projects and more time preparing bids.",
+      "email": "fred@divradar.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cincinnati",
+        "addressRegion": "OH",
+        "addressCountry": "US"
+      },
+      "areaServed": ["US", "CA"]
+    }
+    </script>
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-color: #e65c00; /* Construction Orange */
+            --primary-hover: #cc5200;
+            --text-dark: #111827;
+            --text-body: #4b5563;
+            --bg-light: #ffffff;
+            --bg-gray: #f9fafb;
+            --footer-bg: #1e293b;
+            --footer-text: #e5e7eb;
+            --border-color: #e5e7eb;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text-body);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            color: var(--text-dark);
+            line-height: 1.2;
+            font-weight: 700;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--primary-hover);
+            text-decoration: underline;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.375rem;
+            font-weight: 600;
+            text-align: center;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background-color: var(--primary-hover);
+            color: white;
+            text-decoration: none;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 3rem auto;
+            font-size: 1.125rem;
+        }
+
+        section {
+            padding: 5rem 0;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--bg-light);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            letter-spacing: -0.5px;
+        }
+        
+        .logo span {
+            color: var(--primary-color);
+        }
+
+        .nav-links {
+            display: none; /* Mobile hidden by default, could add hamburger but keeping it simple/CSS only */
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            font-weight: 500;
+            text-decoration: none;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: var(--bg-gray);
+            padding: 6rem 0 8rem 0;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin: 0 auto 2.5rem auto;
+            color: var(--text-body);
+        }
+
+        /* Services/Features Section */
+        .features {
+            background-color: var(--bg-light);
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--bg-light);
+            border: 1px solid var(--border-color);
+            border-radius: 0.5rem;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-color);
+        }
+
+        .card-icon {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 64px;
+            height: 64px;
+            background-color: #fff3ed; /* Light orange bg */
+            border-radius: 50%;
+            margin: 0 auto 1.5rem auto;
+            color: var(--primary-color);
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        /* About Section */
+        .about {
+            background-color: var(--bg-gray);
+        }
+        
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.125rem;
+        }
+
+        /* FAQ Section */
+        .faq {
+            background-color: var(--bg-light);
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        details {
+            background-color: var(--bg-light);
+            border: 1px solid var(--border-color);
+            border-radius: 0.5rem;
+            margin-bottom: 1rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        summary {
+            padding: 1.25rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            cursor: pointer;
+            list-style: none;
+            position: relative;
+            padding-right: 3rem;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            position: absolute;
+            right: 1.25rem;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            transition: var(--transition);
+        }
+
+        details[open] summary::after {
+            content: '-';
+        }
+
+        details p {
+            padding: 0 1.25rem 1.25rem 1.25rem;
+            color: var(--text-body);
+            border-top: 1px solid var(--border-color);
+            margin-top: 1rem;
+            padding-top: 1rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            background-color: var(--bg-gray);
+            text-align: center;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-top: 2rem;
+            font-size: 1.125rem;
+        }
+
+        .contact-item strong {
+            display: block;
+            color: var(--text-dark);
+            margin-bottom: 0.25rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--footer-bg);
+            color: var(--footer-text);
+            padding: 4rem 0 2rem 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-col h4 {
+            color: #ffffff;
+            margin-bottom: 1.25rem;
+            font-size: 1.25rem;
+        }
+
+        .footer-col p, .footer-col a {
+            color: var(--footer-text);
+            margin-bottom: 0.75rem;
+            display: block;
+        }
+
+        .footer-col a:hover {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.875rem;
+        }
+
+        /* Responsive Design */
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+
+            .grid-3 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .contact-info {
+                flex-direction: row;
+                justify-content: center;
+                gap: 4rem;
+            }
+        }
+    
+    /* Contrast safety net */
+    body { color: #1f2937; }
+    h1, h2, h3, h4, h5, h6 { color: #111827; }
+    p, li, span, div, a, td, th, label, summary { color: inherit; }
+    nav, nav * { color: #374151; }
+    nav a:hover { opacity: 0.8; }
+    footer, footer * { color: #e5e7eb; }
+    footer h1, footer h2, footer h3, footer h4, footer h5, footer h6 { color: #ffffff; }
+    footer a { color: #ffffff; }
+    footer a:hover { opacity: 0.8; }
+    
+</style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="https://divradar.com/" class="logo">Div<span>Radar</span></a>
+            <nav class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>The Premier Platform for Construction Bid Discovery</h1>
+                <p>If you want to <a href="https://divradar.com/">find construction leads</a> before your competitors do, you are in the right place. We help construction businesses spend less time searching for projects and more time preparing winning bids.</p>
+                <a href="#contact" class="btn">Start Discovering Leads</a>
+            </div>
+        </section>
+
+        <!-- Features/Services Section -->
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">Organizing Leads Has Never Been Easier</h2>
+                <p class="section-subtitle">DivRadar provides the tools you need to streamline your bidding process and stay ahead of the competition.</p>
+                
+                <div class="grid-3">
+                    <!-- Card 1 -->
+                    <div class="card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                        </div>
+                        <h3>Comprehensive Scanning</h3>
+                        <p>We scan city, county, school district, and state sources, along with newspaper legal notices across the United States and Canada to bring you the best opportunities.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+                            </svg>
+                        </div>
+                        <h3>Advanced Filtering</h3>
+                        <p>Don't waste time on irrelevant data. Easily filter opportunities by state, specific trade, and project size to pinpoint exactly what your business needs.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Real-Time Tracking</h3>
+                        <p>Review plans and specifications directly on our platform. Track addenda, plan revisions, and deadline changes in real time so you never miss an update.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">About DivRadar</h2>
+                <div class="about-content">
+                    <p>DivRadar is the premier online construction bid discovery platform. Our mission is simple: we want to help contractors, subcontractors, and suppliers <a href="https://divradar.com/">find construction leads</a> with maximum efficiency. By aggregating data from thousands of fragmented sources across North America, we provide a centralized hub where you can discover, organize, and track your next big project. Stop searching manually and let our radar do the heavy lifting for you.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know about our bid discovery platform.</p>
+                
+                <div class="faq-container">
+                    <details>
+                        <summary>What is DivRadar?</summary>
+                        <p>DivRadar is a premier online platform designed specifically for the construction industry. We aggregate and organize construction project data to help businesses discover upcoming bids, review plans, and manage their pipeline efficiently.</p>
+                    </details>
+                    
+                    <details>
+                        <summary>Where do you source your project data?</summary>
+                        <p>We utilize advanced technology to scan city, county, school district, and state government sources. Additionally, we monitor newspaper legal notices across both the United States and Canada to ensure comprehensive coverage.</p>
+                    </details>
+                    
+                    <details>
+                        <summary>How does DivRadar help me <a href="https://divradar.com/">find construction leads</a> specific to my business?</summary>
+                        <p>Our platform features powerful filtering tools. You can easily sort and filter opportunities by state, your specific trade, and the overall project size, ensuring you only see leads that are relevant to your capabilities.</p>
+                    </details>
+                    
+                    <details>
+                        <summary>Can I view project plans and specifications on the platform?</summary>
+                        <p>Yes! DivRadar allows you to review plans and specifications directly within our system. This saves you the hassle of navigating away to third-party sites to evaluate a project's requirements.</p>
+                    </details>
+                    
+                    <details>
+                        <summary>How do I stay updated on project changes?</summary>
+                        <p>We provide real-time tracking features. Once you are following a project, you can easily track addenda, plan revisions, and deadline changes as they happen, ensuring your bids are always accurate and submitted on time.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Ready to Grow Your Pipeline?</h2>
+                <p class="section-subtitle">If you are ready to <a href="https://divradar.com/">find construction leads</a> and win more bids, get in touch with us today.</p>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <strong>Email Us</strong>
+                        <a href="mailto:fred@divradar.com">fred@divradar.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Headquarters</strong>
+                        <span>Cincinnati, OH, United States</span>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 3rem;">
+                    <a href="mailto:fred@divradar.com" class="btn">Contact Us Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DivRadar</h4>
+                    <p>The premier online construction bid discovery platform. Discover upcoming projects before your competitors do.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#features">Features</a>
+                    <a href="#about">About Us</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="https://divradar.com/">Find Construction Leads</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <p>Cincinnati, OH<br>United States</p>
+                    <a href="mailto:fred@divradar.com">fred@divradar.com</a>
+                    
+                    <div style="margin-top: 1rem;">
+                        <strong>Follow Us:</strong><br>
+                        <a href="#" style="display: inline-block; margin-right: 10px; margin-top: 5px;">LinkedIn</a>
+                        <a href="#" style="display: inline-block; margin-right: 10px; margin-top: 5px;">Twitter</a>
+                        <a href="#" style="display: inline-block; margin-top: 5px;">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DivRadar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
