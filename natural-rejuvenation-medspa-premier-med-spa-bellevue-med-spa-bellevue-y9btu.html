@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natural Rejuvenation MedSpa | Premier Med Spa Bellevue</title>
+    <meta name="description" content="Natural Rejuvenation MedSpa offers advanced aesthetic treatments. As a leading med spa Bellevue trusts, we specialize in non-surgical rejuvenation and personalized care.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://naturalrejuvenationmedspa.com/">
+    <meta property="og:title" content="Natural Rejuvenation MedSpa | Premier Med Spa Bellevue">
+    <meta property="og:description" content="Experience advanced aesthetic treatments and non-surgical rejuvenation at Bellevue's premier med spa.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://naturalrejuvenationmedspa.com/">
+    <meta property="twitter:title" content="Natural Rejuvenation MedSpa | Premier Med Spa Bellevue">
+    <meta property="twitter:description" content="Experience advanced aesthetic treatments and non-surgical rejuvenation at Bellevue's premier med spa.">
+
+    <!-- Schema.org LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Natural Rejuvenation MedSpa",
+      "url": "https://naturalrejuvenationmedspa.com/",
+      "description": "Natural Rejuvenation MedSpa offers advanced aesthetic treatments in Bellevue, WA. Specializing in non-surgical rejuvenation, our expert team provides personalized care using cutting-edge technology.",
+      "telephone": "+1-425-281-4325",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2320 130th Ave NE Building E, Suite 120",
+        "addressLocality": "Bellevue",
+        "addressRegion": "WA",
+        "postalCode": "98005",
+        "addressCountry": "US"
+      },
+      "hasMap": "https://www.google.com/maps?cid=12006406980622923120",
+      "priceRange": "$$"
+    }
+    </script>
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-color: #2A9D8F; /* Sophisticated Teal */
+            --primary-hover: #218276;
+            --text-dark: #1f2937;
+            --text-light: #4b5563;
+            --bg-white: #ffffff;
+            --bg-light-gray: #f9fafb;
+            --footer-bg: #1e293b;
+            --footer-text: #e5e7eb;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-white);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--primary-hover);
+        }
+
+        /* SEO Keyword Link Styling */
+        a.keyword-link {
+            text-decoration: underline;
+            text-decoration-color: var(--primary-color);
+            text-decoration-thickness: 2px;
+            text-underline-offset: 2px;
+            font-weight: 600;
+        }
+
+        h1, h2, h3, h4 {
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-padding {
+            padding: 5rem 0;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--bg-white);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            font-weight: 600;
+            text-align: center;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            background-color: var(--primary-hover);
+            color: var(--bg-white);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--bg-white);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo-text {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            letter-spacing: -0.5px;
+        }
+
+        .logo-text span {
+            color: var(--primary-color);
+        }
+
+        .nav-links {
+            display: none; /* Hidden on mobile, shown on desktop */
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e6f7f5 100%);
+            padding: 6rem 1.5rem;
+            text-align: center;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero p {
+            font-size: 1.125rem;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+            color: var(--text-dark);
+        }
+
+        /* Intro/About Section */
+        .intro {
+            background-color: var(--bg-white);
+        }
+        
+        .intro-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .intro-content p {
+            font-size: 1.1rem;
+        }
+
+        /* Services Section */
+        .services {
+            background-color: var(--bg-light-gray);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--bg-white);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid #f3f4f6;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-color);
+        }
+
+        .service-icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 1.5rem auto;
+            color: var(--primary-color);
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        /* FAQ Section */
+        .faq {
+            background-color: var(--bg-white);
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        details {
+            background-color: var(--bg-light-gray);
+            border-radius: 4px;
+            margin-bottom: 1rem;
+            border: 1px solid #e5e7eb;
+        }
+
+        summary {
+            padding: 1.25rem;
+            font-weight: 600;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            transition: transform 0.3s;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            padding: 0 1.25rem 1.25rem 1.25rem;
+            margin: 0;
+        }
+
+        /* Contact Section */
+        .contact {
+            background-color: var(--bg-light-gray);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        .contact-info {
+            background: var(--bg-white);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-info h3 {
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        .contact-detail {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-detail strong {
+            display: block;
+            color: var(--text-dark);
+            margin-bottom: 0.25rem;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--footer-bg);
+            color: var(--footer-text);
+            padding: 3rem 0 1.5rem 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-col h4 {
+            color: var(--bg-white);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .footer-col p, .footer-col a {
+            color: var(--footer-text);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .footer-col a:hover {
+            color: var(--primary-color);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.875rem;
+        }
+
+        /* Media Queries */
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+                align-items: start;
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    
+    /* Contrast safety net */
+    body { color: #1f2937; }
+    h1, h2, h3, h4, h5, h6 { color: #111827; }
+    p, li, span, div, a, td, th, label, summary { color: inherit; }
+    nav, nav * { color: #374151; }
+    nav a:hover { opacity: 0.8; }
+    footer, footer * { color: #e5e7eb; }
+    footer h1, footer h2, footer h3, footer h4, footer h5, footer h6 { color: #ffffff; }
+    footer a { color: #ffffff; }
+    footer a:hover { opacity: 0.8; }
+    
+</style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="https://naturalrejuvenationmedspa.com/" class="logo-text">
+                Natural <span>Rejuvenation</span> MedSpa
+            </a>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Welcome to the Premier <a href="https://naturalrejuvenationmedspa.com/" class="keyword-link">Med Spa Bellevue</a> Trusts</h1>
+                <p>Natural Rejuvenation MedSpa offers advanced aesthetic treatments. Specializing in non-surgical rejuvenation, our expert team provides personalized care using cutting-edge technology to help you look and feel your best.</p>
+                <a href="#contact" class="btn">Book Your Consultation</a>
+            </div>
+        </section>
+
+        <!-- About/Intro Section -->
+        <section id="about" class="intro section-padding">
+            <div class="container">
+                <div class="intro-content">
+                    <h2>Discover Your Natural Beauty</h2>
+                    <p>If you are searching for a top-tier <a href="https://naturalrejuvenationmedspa.com/" class="keyword-link">med spa Bellevue</a> residents rely on for natural-looking results, you have found your destination. At Natural Rejuvenation MedSpa, we believe that aesthetic enhancement should highlight your unique features, not mask them. Our clinic is equipped with the latest technology to provide safe, effective, and non-invasive treatments tailored specifically to your skin and body goals.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section-padding">
+            <div class="container">
+                <h2 class="section-title">Advanced Treatments at Our <a href="https://naturalrejuvenationmedspa.com/" class="keyword-link">Med Spa Bellevue</a></h2>
+                
+                <div class="services-grid">
+                    <!-- Service Card 1 -->
+                    <div class="service-card">
+                        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z"></path>
+                        </svg>
+                        <h3>Skin Rejuvenation</h3>
+                        <p>Restore your youthful glow with our cutting-edge therapies designed to improve skin texture, tone, and overall vitality without surgery.</p>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="service-card">
+                        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2C12 2 4 6 4 14C4 18.418 7.582 22 12 22C16.418 22 20 18.418 20 14C20 6 12 2 12 2Z"></path>
+                            <path d="M12 22V12"></path>
+                        </svg>
+                        <h3>Body Contouring</h3>
+                        <p>Achieve your desired silhouette with our advanced, non-surgical body sculpting solutions that target stubborn areas and define your natural shape.</p>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="service-card">
+                        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <line x1="12" y1="2" x2="12" y2="8"></line>
+                            <line x1="12" y1="16" x2="12" y2="22"></line>
+                            <line x1="2" y1="12" x2="8" y2="12"></line>
+                            <line x1="16" y1="12" x2="22" y2="12"></line>
+                        </svg>
+                        <h3>Targeted Aesthetics</h3>
+                        <p>Experience precision care with treatments expertly administered by our specialists to enhance your features with subtle, beautiful results.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq section-padding">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-container">
+                    
+                    <details>
+                        <summary>What makes you the leading <a href="https://naturalrejuvenationmedspa.com/" class="keyword-link">med spa Bellevue</a> has to offer?</summary>
+                        <p>We stand out due to our unwavering commitment to personalized care, our investment in cutting-edge aesthetic technology, and our highly trained expert team dedicated to achieving natural, non-surgical rejuvenation results for every client.</p>
+                    </details>
+
+                    <details>
+                        <summary>Are your aesthetic treatments safe?</summary>
+                        <p>Absolutely. Client safety is our top priority. We utilize industry-leading, FDA-cleared technology, and all procedures are administered by extensively trained and certified professionals.</p>
+                    </details>
+
+                    <details>
+                        <summary>How do I know which treatment is right for me?</summary>
+                        <p>We begin every client journey with a comprehensive, one-on-one consultation. Our experts will assess your unique needs, discuss your aesthetic goals, and create a customized treatment plan tailored specifically to you.</p>
+                    </details>
+
+                    <details>
+                        <summary>Is there significant downtime after your procedures?</summary>
+                        <p>Because we specialize in non-surgical rejuvenation, the majority of our treatments require little to no downtime. Most clients are able to return to their normal daily activities immediately following their appointment.</p>
+                    </details>
+
+                    <details>
+                        <summary>How can I book an appointment?</summary>
+                        <p>Booking is easy! You can call our Bellevue clinic directly at (425) 281-4325, or visit us in person to schedule your initial consultation.</p>
+                    </details>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <h2 class="section-title">Visit Our Bellevue Clinic</h2>
+                <div class="contact-grid">
+                    
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        
+                        <div class="contact-detail">
+                            <strong>Address:</strong>
+                            <p>2320 130th Ave NE Building E, Suite 120<br>Bellevue, WA, 98005<br>United States</p>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <strong>Phone:</strong>
+                            <p><a href="tel:4252814325">(425) 281-4325</a></p>
+                        </div>
+
+                        <div class="contact-detail">
+                            <strong>Business Hours:</strong>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
+                        </div>
+
+                        <a href="tel:4252814325" class="btn" style="width: 100%; margin-top: 1rem;">Call Now to Book</a>
+                    </div>
+
+                    <div class="map-container">
+                        <!-- Using a search-based embed for reliability based on the provided address -->
+                        <iframe src="https://maps.google.com/maps?q=2320%20130th%20Ave%20NE%20Building%20E,%20Suite%20120,%20Bellevue,%20WA,%2098005&t=&z=14&ie=UTF8&iwloc=&output=embed" title="Natural Rejuvenation MedSpa Location Map" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Natural Rejuvenation MedSpa</h4>
+                    <p>Advanced aesthetic treatments and non-surgical rejuvenation in Bellevue, WA.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#about">About Us</a>
+                    <a href="#services">Our Services</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#contact">Contact Us</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Connect With Us</h4>
+                    <p>2320 130th Ave NE Building E, Suite 120<br>Bellevue, WA 98005</p>
+                    <p>Phone: (425) 281-4325</p>
+                    <a href="https://www.google.com/maps?cid=12006406980622923120" target="_blank" rel="noopener noreferrer">Google Business Profile</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Natural Rejuvenation MedSpa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
